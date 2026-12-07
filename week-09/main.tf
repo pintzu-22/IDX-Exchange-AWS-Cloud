@@ -67,7 +67,7 @@ resource "aws_ecs_task_definition" "property_api" {
     name        = "property-api"
     image       = "629690103267.dkr.ecr.us-east-1.amazonaws.com/property-api:latest"
     essential   = true
-    porMappings = [{ containerPort = 8080, hostPort = 8080 }]
+    portMappings = [{ containerPort = 8080, hostPort = 8080 }]
   }])
 }
 resource "aws_ecs_service" "property_api" {
