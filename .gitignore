@@ -1,9 +1,13 @@
 .DS_Store
+.venv/
+__pycache__/
+*.pyc
 
-# For terraform
+# terraform
 .terraform/
 *.tfstate
 *.tfstate.*
-*.tfplan
 *.tfvars
 *.tfvars.json
+*.tfplan
+.env
